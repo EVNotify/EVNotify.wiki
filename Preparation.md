@@ -10,6 +10,6 @@ After you've fulfilled all the requirements to use EVNotify, you should follow t
 7. You can then switch to the overview page over the navigation bar - if everything was set up successfully, you should see the state of charge of your car after a few seconds.
 8. Please be patient - depending on your sync interval and the quality of your obd2 dongle, it can take some automatic retries until the state of charge can be fetched from the car. Ensure that the car is on or at least charging to be able to get the state of charge. If the connection still fails, ensure you have set up the bluetooth connection correctly.
 
-### Normal use
+### Normal use:
 1. After you've once setup the first-time setup successfully you only have to make sure that bluetooth is enabled. Then simply start EVNotify.
 2. The connection will be automatically established.
