@@ -21,7 +21,7 @@ _But wait - the EVNotifyBot can do a lot more cool things!_
 Here is a list of cool things - there seems to be a lot more cool things coming - or already implemented? Can you discover all of them?
 
 * `/subscribe` - Link your telegram account to retrieve notifications when the desired state of charge has been received.
-* `/unsubscribe` - Unlink your telegram account to longer receive any notifications.
+* `/unsubscribe` - Unlink your telegram account to longer receive any notifications. You can subscribe again at any time.
 * `/help` - Some help.
 * `/start` - A little introduction.
 * `/soc` - Retrieve the current state of charge of your car*
