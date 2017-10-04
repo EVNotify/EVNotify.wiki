@@ -1,8 +1,17 @@
 EVNotify requires Android 4.1 or greater. Android 5 or greater is recommended.
 
-You will need a bluetooth-capable OBD2-Dongle. WiFi-Dongle will **_not_** work!
-EVNotify works with ELM327-Dongles. Not all dongles may be compatible with commands for EVNotify. There is unfortunately no guarantee.
+You will need a Bluetooth-capable OBD2-Dongle. WiFi-Dongle will **_not_** work!
+EVNotify works with ELM327-Dongles. Not all dongles may be compatible with commands for EVNotify. There is, unfortunately, no guarantee.
 Here is a list, which will be expanded, with dongles, which are declared as compatible.
 * http://amzn.to/2fzDxIK (very small, costs less, slow)
 * http://amzn.to/2fAPPk5 (very big, costs more, fast)
 * http://amzn.to/2fqb1c9 (very big, costs mediocre, fast)
+
+EVNotify runs also on so-called Android TV Sticks - these are simple, small and cheap android devices. They only need to be configured once. EVNotify will be optimized for them (autostart function) within a future update.
+Here is a list of Android TV Sticks:
+* http://amzn.to/2yqmIew
+
+Android TV Sticks come with no internet - so you'll need a hotspot. You can either use an existing one - or use these surf sticks.
+Here is a list with good surf sticks.
+* http://amzn.to/2wxFHPo
+* http://amzn.to/2xRRlJ0
