@@ -13,5 +13,5 @@ Here is a list of Android TV Sticks:
 
 Android TV Sticks come with no internet - so you'll need a hotspot. You can either use an existing one - or use these surf sticks.
 Here is a list with good surf sticks.
-* http://amzn.to/2wxFHPo
-* http://amzn.to/2xRRlJ0
+* http://amzn.to/2wxFHPo (You will then also need http://amzn.to/2yVM0A7)
+* http://amzn.to/2AsSoRF (This should work directly without an additional router)
