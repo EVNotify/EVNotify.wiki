@@ -6,8 +6,8 @@ Here is a list, which will be expanded, with dongles, which are declared as comp
 * https://amzn.to/2GoLLU4 (very small, costs less)
 * https://amzn.to/2Gruf1o (very small, costs mediocre)
 * http://amzn.to/2fzDxIK (very small, costs less)
-* http://amzn.to/2fAPPk5 (very big, costs more)
-* http://amzn.to/2fqb1c9 (very big, costs mediocre)
+* http://amzn.to/2fAPPk5 (very big, costs mediocre)
+* http://amzn.to/2fqb1c9 (very big, costs more)
 
 EVNotify runs also on so-called Android TV Sticks - these are simple, small and cheap android devices. They only need to be configured once. EVNotify will be optimized for them (autostart function) within a future update.
 Here is a list of Android TV Sticks:
