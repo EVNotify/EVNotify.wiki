@@ -5,7 +5,6 @@ EVNotify works with ELM327-Dongles. Not all dongles may be compatible with comma
 Here is a list, which will be expanded, with dongles, which are declared as compatible.
 * https://amzn.to/2GoLLU4 (very small, costs less)
 * https://amzn.to/2Gruf1o (very small, costs mediocre)
-* http://amzn.to/2fzDxIK (very small, costs less)
 * http://amzn.to/2fAPPk5 (very big, costs mediocre)
 * http://amzn.to/2fqb1c9 (very big, costs more)
 
