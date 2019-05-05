@@ -10,6 +10,7 @@ I'm not responsible for non-working, incompatible dongles.
 **Android compatible dongles:**
 * https://amzn.to/2GoLLU4 (very small, costs less, recommended)
 * https://amzn.to/2RiHJ4q (very small, costs less)
+* https://amzn.to/2DQ5LuW (very small, costs mediocre, recommended)
 * https://amzn.to/2Gruf1o (very small, costs mediocre)
 * http://amzn.to/2fAPPk5 (very big, costs mediocre)
 * http://amzn.to/2fqb1c9 (very big, costs more)
