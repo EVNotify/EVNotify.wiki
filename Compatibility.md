@@ -18,14 +18,9 @@ I'm not responsible for non-working, incompatible dongles.
 **iOS compatible dongles:**
 * https://amzn.to/2Z2VhBw
 
+**WARNING: iOS bluetooth connection handling is in development. Currently it will not work!**
+
+** There is no guarantee if the dongles are working, because manufacture can change! ** 
+
 There is a PlugAndPlay solution, that can be bought: https://openwb.de/shop/?product=evnotipi-plugnplay
 The system can also be built yourself. Tutorials will follow.
-
-EVNotify runs also on so-called Android TV Sticks - these are simple, small and cheap android devices. They only need to be configured once. However, they need configuration and is therefore not recommended for beginners. Furthermore they run on old android versions, which is not really compatible with future updates of EVNotify.
-Here is a list of Android TV Sticks:
-* http://amzn.to/2yqmIew
-
-Android TV Sticks come with no internet - so you'll need a hotspot. You can either use an existing one - or use these surf sticks.
-Here is a list with good surf sticks.
-* http://amzn.to/2wxFHPo (You will then also need http://amzn.to/2yVM0A7)
-* http://amzn.to/2AsSoRF (This should work directly without an additional router)
