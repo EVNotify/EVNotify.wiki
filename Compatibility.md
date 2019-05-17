@@ -20,7 +20,7 @@ I'm not responsible for non-working, incompatible dongles.
 
 **WARNING: iOS bluetooth connection handling is in development. Currently it will not work!**
 
-**There is no guarantee if the dongles are working, because manufacture can change!** 
+**There is no guarantee that the dongles are working, because manufacture can change!** 
 
 There is a PlugAndPlay solution, that can be bought: https://openwb.de/shop/?product=evnotipi-plugnplay
 The system can also be built yourself. Tutorials will follow.
