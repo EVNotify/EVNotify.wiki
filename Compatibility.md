@@ -3,6 +3,9 @@ EVNotify is now also available for iOS, but currently, Bluetooth communication i
 
 You will need a Bluetooth-capable OBD2-Dongle. WiFi-Dongle will **_not_** work!
 EVNotify works with ELM327-Dongles. Not all dongles may be compatible with commands for EVNotify. There is, unfortunately, no guarantee.
+
+Since EVNotify consumes a lot of energy due to bluetooth connectivity and watch, it's highly recommended to also buy a powerbank. For example this one: https://amzn.to/2Wvp3kL
+
 Here is a list, which will be expanded, with dongles, which are declared as compatible.
 Unfortunately, even the listed dongles, can be incompatible due to different manufactures.
 I'm not responsible for non-working, incompatible dongles.
