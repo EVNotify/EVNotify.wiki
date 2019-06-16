@@ -12,4 +12,4 @@ In order to be able to use EVNotify and remotly control the state of charge of y
 * Only Android 4.1 or greater is supported (Android 4.X still has some bugs, running Android 5 or greater is therefore recommended)
 * You need a bluetooth OBD2-Dongle - WiFi Dongles will not work! For a full list of supported dongles, please visit the desired section in this wiki
 * Internet connection is required for remote functions. App itself will communicate only locally with the car. The data usage on requests is very low - only a few bytes are transported with every request
-* Currently supported cars are the Hyundai IONIQ (electric) as well as the Kia Soul EV. More cars will be supported soon
+* For supported cars and dongles please visit the desired section in this wiki
