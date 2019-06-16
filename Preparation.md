@@ -17,7 +17,7 @@ _Choose a strong and secure password._
 
 ![First-Time-Setup Dialog 3](https://evnotify.de/wiki/New_Setup.png)
 
-_Your account has been created. You can adjust the settings at any time. _
+_Your account has been created. You can adjust the settings at any time._
 
 6. After the setup, you have the possibility to customize the settings - more information regarding to the settings and all features in the next topic.
 7. You can then switch to the dashboard page over the navigation bar - if everything was set up successfully, you should see the state of charge of your car after a few seconds.
