@@ -27,3 +27,24 @@ I'm not responsible for non-working, incompatible dongles.
 
 There is a PlugAndPlay solution, that can be bought: https://openwb.de/shop/?product=evnotipi-plugnplay
 The system can also be built yourself. Tutorials will follow.
+
+**Supported cars**
+- Hyundai IONIQ Elektro: Full Support
+- Hyundai IONIQ Hybrid: Basic Support
+- Hyundai IONIQ PlugIn-Hybrid: Basic Support
+- Kia Soul EV (27kWh): Full Support
+- Kia Soul EV (30kWh): Full Support
+- Kia Niro EV**: Full Support
+- Kia Niro Hybrid**: Basic Support
+- Kia Niro PlugIn-Hybrid**: Basic Support
+- Kia Optima PlugIn-Hybrid**: Basic Support
+- Kia Ray EV**: Basic Support
+- Opel Ampera E: Basic Support
+- Hyundai Kona Elektro: Full Support
+- Renault Zoe: Basic Support
+
+** Releases within next patches in the future. Bugfixes for current releases have priority.
+
+Full Support = Besides state of charge more data
+
+Basic Support = Just state of charge, may be extended within the future.
