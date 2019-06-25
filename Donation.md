@@ -1,6 +1,6 @@
 Developing and maintaining the project EVNotify costs me a lot of money. In addition to the time, which I invest in new updates, running costs, such as server fees and domain costs, as well as fees for developer licences, are incurred.
 Nevertheless I decided to make EVNotify public available for all - for free. No costs, no extra-features for users, who pay. Everything is and will stay free. Furthermore I decided to make EVNotify open-source, so everyone can contribute to EVNotify - and makes it even more better.
 If you still want to donate - and want to thank me for my work - even when you will not get any benefits (apart from a big thank you!) - you can do it via [PayPal](https://www.paypal.me/GPlay97). Now you also have the possibility to donate via [Patreon](https://patreon.com/GPlay97).
-If you want to follow my live streams, where I am also developing for EVNotify, you can also donate (it will appear on the stream, when I'm currently live) via [Streamlabs](https://streamlabs.com/GPlay97)
+If you want to follow my live streams on [Twitch](https://twitch.tv/GPlay97), where I am also developing for EVNotify, you can also donate (it will appear on the stream, when I'm currently live) via [Streamlabs](https://streamlabs.com/GPlay97)
 
 **I appreciate every little cent - please do not give me large donations. EVNotity is a project, I'm working on because I love it - not because I want money. You don't have to donate. It's just an opportunity if you want to thank me.**
