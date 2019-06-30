@@ -4,3 +4,8 @@ If you still want to donate - and want to thank me for my work - even when you w
 If you want to follow my live streams on [Twitch](https://twitch.tv/GPlay97), where I am also developing for EVNotify, you can also donate (it will appear on the stream, when I'm currently live) via [Streamlabs](https://streamlabs.com/GPlay97)
 
 **I appreciate every little cent - please do not give me large donations. EVNotity is a project, I'm working on because I love it - not because I want money. You don't have to donate. It's just an opportunity if you want to thank me.**
+
+You can also support me for free when you buy something on Amazon.
+
+Just use this [link](https://www.amazon.de/?tag=gplay97-21). If you then buy something within this session (without closing tab or browser), I get a little provision. Alternatively, you can also append the Ref Tag at the very end of the product URL of Amazon you want to buy, e.g. `amazon.de/product/123/?tag=gplay97-21` or if not only  param in URL (? already exists), then `amazon.de/product/123/?some=thing&tag=gplay97-21`.
+Thank you <3
