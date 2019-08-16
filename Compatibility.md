@@ -1,5 +1,5 @@
 EVNotify requires Android 4.1 or greater. Android 5 or greater is recommended.
-EVNotify is now also available for iOS, but currently, Bluetooth communication is **_not_** working yet. It's in development for iOS devices.
+EVNotify is now also available for iOS, but you will need specific BLE Dongles, see section below.
 
 You will need a Bluetooth-capable OBD2-Dongle. WiFi-Dongle will **_not_** work!
 EVNotify works with ELM327-Dongles. Not all dongles may be compatible with commands for EVNotify. There is, unfortunately, no guarantee.
@@ -20,8 +20,6 @@ I'm not responsible for non-working, incompatible dongles.
 
 **iOS compatible dongles:**
 * https://amzn.to/2Z2VhBw
-
-**WARNING: iOS bluetooth connection handling is in development. Currently it will not work!**
 
 **There is no guarantee that the dongles are working, because manufacture can change!** 
 
