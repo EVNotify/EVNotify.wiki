@@ -12,6 +12,7 @@ I'm not responsible for non-working, incompatible dongles.
 
 **Android compatible dongles:**
 * https://amzn.to/2GoLLU4 (very small, costs less, recommended)
+* https://amzn.to/2LmgMHd (very small, costs less, recommended)
 * https://amzn.to/2RiHJ4q (very small, costs less)
 * https://amzn.to/2DQ5LuW (very small, costs mediocre, recommended)
 * https://amzn.to/2Gruf1o (very small, costs mediocre)
@@ -20,6 +21,9 @@ I'm not responsible for non-working, incompatible dongles.
 
 **iOS compatible dongles:**
 * https://amzn.to/2Z2VhBw
+
+** iOS version is still in early-access state. Not stable! **
+
 
 **There is no guarantee that the dongles are working, because manufacture can change!** 
 
