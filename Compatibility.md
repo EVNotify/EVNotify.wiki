@@ -10,7 +10,10 @@ Here is a list, which will be expanded, with dongles, which are declared as comp
 Unfortunately, even the listed dongles, can be incompatible due to different manufactures.
 I'm not responsible for non-working, incompatible dongles.
 
+Currently most of the dongles are unavailable.
+
 **Android compatible dongles:**
+* https://amzn.to/37MYIQq (very small, costs less, with power button)
 * https://amzn.to/2GoLLU4 (very small, costs less, recommended)
 * https://amzn.to/2LmgMHd (very small, costs less, recommended)
 * https://amzn.to/2RiHJ4q (very small, costs less)
