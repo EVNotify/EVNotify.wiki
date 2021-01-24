@@ -50,6 +50,7 @@ The system can also be built yourself. Tutorials will follow.
 - Opel Ampera E: Basic Support
 - Hyundai Kona Elektro: Full Support
 - Renault Zoe: Basic Support
+- VW ID3: Basic / Experimental Support
 
 ** Releases within next patches in the future. Bugfixes for current releases have priority.
 
