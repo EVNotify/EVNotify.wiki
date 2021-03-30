@@ -12,7 +12,7 @@ I'm not responsible for non-working, incompatible dongles.
 
 Currently most of the dongles are unavailable.
 
-**EVNotify also has a pre-configured ready-to-start device with automatic mechanism to turn on and off automatically when charging or driving:** It can be bought via https://shop.evnotify.de or via mail at info@evnotify.de.
+**EVNotify also has a pre-configured ready-to-start device with automatic mechanism to turn on and off automatically when charging or driving:** It can be bought via https://shop.evnotify.de / https://shop.evnotify.com or via mail at info@evnotify.de.
 
 **Android compatible dongles:**
 * https://amzn.to/3fjjyxC (very small, costs less)
