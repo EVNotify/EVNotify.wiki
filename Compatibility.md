@@ -13,7 +13,6 @@ I'm not responsible for non-working, incompatible dongles.
 Currently most of the dongles are unavailable.
 
 **Android compatible dongles:**
-* [Veepeak VP 11 via EV-Doc](https://ev-doc.de/collections/obd-2-diagnosewerkzeuge/products/veepeak-bluetooth-adapter-obd2-diagnosegeraet-evnotify) (very small)
 * https://amzn.to/3fjjyxC (very small, costs less, recommended)
 * https://amzn.to/37MYIQq (very small, costs less, with power button)
 * https://amzn.to/2ty0aal (very big, costs less)
@@ -24,6 +23,7 @@ Currently most of the dongles are unavailable.
 * https://amzn.to/2Gruf1o (very small, costs mediocre)
 * http://amzn.to/2fAPPk5 (very big, costs mediocre)
 * http://amzn.to/2fqb1c9 (very big, costs more)
+* [Veepeak VP 11 via EV-Doc](https://ev-doc.de/collections/obd-2-diagnosewerkzeuge/products/veepeak-bluetooth-adapter-obd2-diagnosegeraet-evnotify) (very small)
 
 **iOS compatible dongles:**
 * https://amzn.to/2Z2VhBw
@@ -51,7 +51,9 @@ The system can also be built yourself. Tutorials will follow.
 - Opel Ampera E: Basic Support
 - Hyundai Kona Elektro: Full Support
 - Renault Zoe: Basic Support
-- VW ID3: Basic / Experimental Support
+- VW ID3: Extended / Experimental Support
+- VW ID4: Extended / Experimental Support
+- VW e-Golf Extended / Experimental Support
 
 ** Releases within next patches in the future. Bugfixes for current releases have priority.
 
